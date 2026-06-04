@@ -1,0 +1,30 @@
+yarn run v1.22.22
+$ next dev
+ ⚠ Port 3000 is in use, trying 3001 instead.
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3001
+
+ ✓ Starting...
+ ✓ Ready in 6.8s
+ ○ Compiling / ...
+ ✓ Compiled / in 5.5s (1384 modules)
+ GET / 200 in 6349ms
+ GET / 200 in 252ms
+ GET / 200 in 215ms
+ GET / 200 in 195ms
+ GET / 200 in 155ms
+ ✓ Compiled in 1970ms (1398 modules)
+ ✓ Compiled in 1286ms (1398 modules)
+ ✓ Compiled in 2.7s (1398 modules)
+ ✓ Compiled in 1052ms (1398 modules)
+ ✓ Compiled in 718ms (698 modules)
+ ✓ Compiled in 365ms (698 modules)
+ ✓ Compiled in 423ms (698 modules)
+ ✓ Compiled in 2.1s (1414 modules)
+ ✓ Compiled in 1935ms (1414 modules)
+ ✓ Compiled in 726ms (1414 modules)
+ ✓ Compiled in 603ms (1414 modules)
+ ✓ Compiled in 721ms (1414 modules)
+ GET / 200 in 522ms
+ ✓ Compiled in 1790ms (1414 modules)
+ ✓ Compiled in 1004ms (1414 modules)
